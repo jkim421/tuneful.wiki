@@ -42,7 +42,7 @@
 | `artist_id`     | integer   | not null, indexed, foreign key |
 | `name`          | string    | not null, indexed         |
 | `genres`        | array    | not null                  |
-| `release_date`  | string    | not null                  |
+| `release_date`  | datetime  | not null                  |
 | `description`   | string    | not null                  |
 | `cover_url`     | string    | not null                  |
 | `downloadable?` | string    | not null                  |
