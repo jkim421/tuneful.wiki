@@ -19,7 +19,7 @@
 | `name`          | string    | not null, indexed         |
 | `bio`           | string    | not null                  |
 | `location`      | string    | not null                  |
-| `profile_picture`| string    | not null                  |
+| `picture_url`   | string    | not null                  |
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
 
@@ -43,7 +43,8 @@
 | `name`          | string    | not null, indexed         |
 | `genre`         | string    | not null                  |
 | `release_date`  | string    | not null                  |
-| `album_picture` | integer   | not null                  |
+| `description`   | string    | not null                  |
+| `cover_url`     | string    | not null                  |
 | `downloadable?` | string    | not null                  |
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
@@ -70,3 +71,13 @@
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
 * index on `[:user_id, artist_id], unique: true`
+
+## `user_downloads`
+| column name     | data type | details                   |
+|     :---        |    :--    |   :---                    |
+| `id`            | integer   | not null, primary key     |
+| `user_id`       | integer   | not null, indexed, foreign key |
+| `album_id`      | integer   | not null, indexed, foreign key |
+| `created_at`    | datetime  | not null                  |
+| `updated_at`    | datetime  | not null                  |
+* index on `[:user_id, album_id], unique: true`
