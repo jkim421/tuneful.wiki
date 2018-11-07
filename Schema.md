@@ -1,270 +1,74 @@
 # Database Schema
 
 ## `users`
-<table>
-  <tr>
-    <th>column name</th>
-    <th>data type</th> 
-    <th>details</th>
-  </tr>
-  <tr>
-    <td>id</td>
-    <td>integer</td> 
-    <td>not null, primary key</td>
-  </tr>
-  <tr>
-    <td>username</td>
-    <td>string</td> 
-    <td>not null, indexed, unique</td>
-  </tr>
-  <tr>
-    <td>email</td>
-    <td>string</td> 
-    <td>not null, indexed, unique</td>
-  </tr>
-  <tr>
-    <td>password_digest</td>
-    <td>string</td> 
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>session_token</td>
-    <td>string</td> 
-    <td>not null, indexed, unique</td>
-  </tr>
-  <tr>
-    <td>created_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>updated_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-  </tr>
-</table>
+|     :---:       |    :--:   |   :---:                   |
+| column name     | data type | details                   |
+|     :---        |    :--    |   :---                    |
+| id              | integer   | not null, primary key     |
+| username        | string    | not null, indexed, unique |
+| email           | string    | not null, indexed, unique |
+| password_digest | string    | not null, indexed, unique |
+| session_token   | string    | not null, indexed, unique |
+| created_at      | datetime  | not null, indexed, unique |
+| updated_at      | datetime  | not null, indexed, unique |
 
 ## `artists`
-<table>
-  <tr>
-    <th>column name</th>
-    <th>data type</th> 
-    <th>details</th>
-  </tr>
-  <tr>
-    <td>id</td>
-    <td>integer</td> 
-    <td>not null, primary key</td>
-  </tr>
-  <tr>
-    <td>user_id</td>
-    <td>integer</td> 
-    <td>not null, foreign_key</td>
-  </tr>
-  <tr>
-    <td>name</td>
-    <td>string</td> 
-    <td>not null, indexed</td>
-  </tr>
-  <tr>
-    <td>bio</td>
-    <td>string</td> 
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>location</td>
-    <td>string</td> 
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>profile_picture</td>
-    <td>string</td> 
-    <td>not null</td>
-  </tr>
- <tr>
-    <td>created_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>updated_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-  </tr>
-</table>
+|     :---:       |    :--:   |   :---:                   |
+| column name     | data type | details                   |
+|     :---        |    :--    |   :---                    |
+| id              | integer   | not null, primary key     |
+| user_id         | integer   | not null, foreign key     |
+| name            | string    | not null, indexed         |
+| bio             | string    | not null                  |
+| location        | string    | not null                  |
+| profile_picture | string    | not null                  |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
 ## `songs`
-<table>
-  <tr>
-    <th>column name</th>
-    <th>data type</th> 
-    <th>details</th>
-  </tr>
-  <tr>
-    <td>id</td>
-    <td>integer</td> 
-    <td>not null, primary key</td>
-  </tr>
-  <tr>
-    <td>artist_id</td>
-    <td>integer</td> 
-    <td>not null, indexed, foreign key</td>
-  </tr>
-  <tr>
-    <td>name</td>
-    <td>string</td> 
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>album_id</td>
-    <td>integer</td> 
-    <td>not null, foreign key</td>
-  </tr>
-  <tr>
-    <td>url</td>
-    <td>string</td> 
-    <td>not null, unique</td>
-  </tr>
-  <tr>
-    <td>downloadable?</td>
-    <td>boolean</td> 
-    <td>not null</td>
-  </tr>
- <tr>
-    <td>created_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>updated_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-  </tr>
- </table>
+|     :---:       |    :--:   |   :---:                   |
+| column name     | data type | details                   |
+|     :---        |    :--    |   :---                    |
+| id              | integer   | not null, primary key     |
+| name            | string    | not null, indexed         |
+| artist_id       | integer   | not null, indexed, foreign key |
+| album_id        | integer   | not null, foreign key     |
+| url             | string    | not null                  |
+| downloadable?   | string    | not null                  |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
 ## `albums`
-<table>
-  <tr>
-    <th>column name</th>
-    <th>data type</th> 
-    <th>details</th>
-  </tr>
-  <tr>
-    <td>id</td>
-    <td>integer</td> 
-    <td>not null, primary key</td>
-  </tr>
-  <tr>
-    <td>artist_id</td>
-    <td>integer</td> 
-    <td>not null, indexed, foreign key</td>
-  </tr>
-  <tr>
-    <td>name</td>
-    <td>string</td> 
-    <td>not null, indexed</td>
-  </tr>
-  <tr>
-    <td>release_date</td>
-    <td>string</td> 
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>genre</td>
-    <td>string</td> 
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>album_picture</td>
-    <td>string</td> 
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>downloadable?</td>
-    <td>boolean</td> 
-    <td>not null</td>
-  </tr>
- <tr>
-    <td>created_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-  </tr>
-  <tr>
-    <td>updated_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-  </tr>
-</table>
+|     :---:       |    :--:   |   :---:                   |
+| column name     | data type | details                   |
+|     :---        |    :--    |   :---                    |
+| id              | integer   | not null, primary key     |
+| artist_id       | integer   | not null, indexed, foreign key |
+| name            | string    | not null, indexed         |
+| genre           | string    | not null                  |
+| release_date    | string    | not null                  |
+| album_picture   | integer   | not null                  |
+| downloadable?   | string    | not null                  |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
 ## `user_comments`
-<table>
-  <tr>
-    <th>column name</th>
-    <th>data type</th> 
-    <th>details</th>
-  </tr>
-  <tr>
-    <td>id</td>
-    <td>integer</td> 
-    <td>not null, primary key</td>
-  </tr>
-  <tr>
-    <td>user_id</td>
-    <td>integer</td> 
-    <td>not null, indexed, foreign key</td>
-  </tr>
-  <tr>
-    <td>album_id</td>
-    <td>integer</td> 
-    <td>not null, indexed, foreign key</td>
-  </tr>
-  <tr>
-    <td>body</td>
-    <td>string</td> 
-    <td>not null, indexed</td>
-  </tr>
-  <tr>
-    <td>created_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-   </tr>
-   <tr>
-    <td>updated_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-   </tr>
-</table>
+|     :---:       |    :--:   |   :---:                   |
+| column name     | data type | details                   |
+|     :---        |    :--    |   :---                    |
+| id              | integer   | not null, primary key     |
+| user_id         | integer   | not null, indexed, foreign key |
+| artist_id       | integer   | not null, indexed, foreign key |
+| body            | string    | not null, indexed         |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
 
 ## `user_follows`
-<table>
-  <tr>
-    <th>column name</th>
-    <th>data type</th> 
-    <th>details</th>
-  </tr>
-  <tr>
-    <td>id</td>
-    <td>integer</td> 
-    <td>not null, primary key</td>
-  </tr>
-  <tr>
-    <td>user_id</td>
-    <td>integer</td> 
-    <td>not null, indexed, foreign key</td>
-  </tr>
-  <tr>
-    <td>artist_id</td>
-    <td>string</td> 
-    <td>not null, indexed, foreign key</td>
-  </tr>
-  <tr>
-    <td>created_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-   </tr>
-   <tr>
-    <td>updated_at</td>
-    <td>datetime</td> 
-    <td>not null</td>
-   </tr>
-</table>
+|     :---:       |    :--:   |   :---:                   |
+| column name     | data type | details                   |
+|     :---        |    :--    |   :---                    |
+| id              | integer   | not null, primary key     |
+| user_id         | integer   | not null, indexed, foreign key |
+| artist_id       | integer   | not null, indexed, foreign key |
+| created_at      | datetime  | not null                  |
+| updated_at      | datetime  | not null                  |
