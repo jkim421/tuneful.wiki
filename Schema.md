@@ -121,6 +121,11 @@
     <td>not null, foreign key</td>
   </tr>
   <tr>
+    <td>url</td>
+    <td>string</td> 
+    <td>not null, unique</td>
+  </tr>
+  <tr>
     <td>downloadable?</td>
     <td>boolean</td> 
     <td>not null</td>
