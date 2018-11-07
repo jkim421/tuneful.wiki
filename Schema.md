@@ -3,66 +3,70 @@
 ## `users`
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
-| id              | integer   | not null, primary key     |
-| username        | string    | not null, indexed, unique |
-| email           | string    | not null, indexed, unique |
-| password_digest | string    | not null, indexed, unique |
-| session_token   | string    | not null, indexed, unique |
-| created_at      | datetime  | not null, indexed, unique |
-| updated_at      | datetime  | not null, indexed, unique |
+| `id`            | integer   | not null, primary key     |
+| `username`      | string    | not null, indexed, unique |
+| `email`         | string    | not null, indexed, unique |
+| `password_digest`| string    | not null, indexed, unique |
+| `session_token` | string    | not null, indexed, unique |
+| `created_at`    | datetime  | not null, indexed, unique |
+| `updated_at`    | datetime  | not null, indexed, unique |
 
 ## `artists`
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
-| id              | integer   | not null, primary key     |
-| user_id         | integer   | not null, foreign key     |
-| name            | string    | not null, indexed         |
-| bio             | string    | not null                  |
-| location        | string    | not null                  |
-| profile_picture | string    | not null                  |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+| `id`            | integer   | not null, primary key     |
+| `user_id`       | integer   | not null, foreign key     |
+| `name`          | string    | not null, indexed         |
+| `bio`           | string    | not null                  |
+| `location`      | string    | not null                  |
+| `profile_picture`| string    | not null                  |
+| `created_at`    | datetime  | not null                  |
+| `updated_at`    | datetime  | not null                  |
 
 ## `songs`
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
-| id              | integer   | not null, primary key     |
-| name            | string    | not null, indexed         |
-| artist_id       | integer   | not null, indexed, foreign key |
-| album_id        | integer   | not null, foreign key     |
-| url             | string    | not null                  |
-| downloadable?   | string    | not null                  |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+| `id`            | integer   | not null, primary key     |
+| `name`          | string    | not null, indexed         |
+| `artist_id`     | integer   | not null, indexed, foreign key |
+| `album_id`      | integer   | not null, foreign key     |
+| `url`           | string    | not null                  |
+| `downloadable?` | string    | not null                  |
+| `created_at`    | datetime  | not null                  |
+| `updated_at`    | datetime  | not null                  |
 
 ## `albums`
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
-| id              | integer   | not null, primary key     |
-| artist_id       | integer   | not null, indexed, foreign key |
-| name            | string    | not null, indexed         |
-| genre           | string    | not null                  |
-| release_date    | string    | not null                  |
-| album_picture   | integer   | not null                  |
-| downloadable?   | string    | not null                  |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+| `id`            | integer   | not null, primary key     |
+| `artist_id`     | integer   | not null, indexed, foreign key |
+| `name`          | string    | not null, indexed         |
+| `genre`         | string    | not null                  |
+| `release_date`  | string    | not null                  |
+| `album_picture` | integer   | not null                  |
+| `downloadable?` | string    | not null                  |
+| `created_at`    | datetime  | not null                  |
+| `updated_at`    | datetime  | not null                  |
+* index on `artist_id`
 
-## `user_comments`
+## `album_comments`
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
-| id              | integer   | not null, primary key     |
-| user_id         | integer   | not null, indexed, foreign key |
-| artist_id       | integer   | not null, indexed, foreign key |
-| body            | string    | not null, indexed         |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+| `id`            | integer   | not null, primary key     |
+| `user_id`       | integer   | not null, indexed, foreign key |
+| `album_id`      | integer   | not null, indexed, foreign key |
+| `body`          | string    | not null, indexed         |
+| `created_at`    | datetime  | not null                  |
+| `updated_at`    | datetime  | not null                  |
+* index on `user_id`
+* index on `album_id`
 
 ## `user_follows`
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
-| id              | integer   | not null, primary key     |
-| user_id         | integer   | not null, indexed, foreign key |
-| artist_id       | integer   | not null, indexed, foreign key |
-| created_at      | datetime  | not null                  |
-| updated_at      | datetime  | not null                  |
+| `id`            | integer   | not null, primary key     |
+| `user_id`       | integer   | not null, indexed, foreign key |
+| `artist_id`     | integer   | not null, indexed, foreign key |
+| `created_at`    | datetime  | not null                  |
+| `updated_at`    | datetime  | not null                  |
+* index on `[:user_id, artist_id], unique: true`
