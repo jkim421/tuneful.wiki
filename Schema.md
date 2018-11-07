@@ -194,6 +194,7 @@
     <td>datetime</td> 
     <td>not null</td>
   </tr>
+</table>
 
 ## `user_comments`
 <table>
