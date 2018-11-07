@@ -5,13 +5,13 @@ tunesmith, a clone of BandCamp, is an online music distribution platform where f
 ### 2. New account creation, login, and guest/demo login
 * Users can create accounts, login, and logout
 * Users can use a demo login go access the site
-* Users can't use certain features without logging in (creating artist page, uploading/downloading music)
+* Users can't use certain features without logging in (following artists, creating artist page, uploading/downloading music)
 ### 3. Artist pages
-* Artist profile with profile picture, bio, links to social media, and albums links
-* Album pages with music player, track list, album details, and user comments
+* Artist profile with profile picture, bio, links to social media, follow button, and albums links
+* Album pages with music player, track list, album details, user comments, similar albums
 ### 4. Song player
 * Users can stream songs made available on album pages
-* Users can skip though songs and switch songs
+* Users can skip though and switch songs
 * Displays song length and remaining time
 ### 5. Search
 * Users can search for artists, albums, or songs through a search bar
