@@ -1,3 +1,3 @@
-## Database Schema
+# Database Schema
 
-`schema`
+## `schema`
