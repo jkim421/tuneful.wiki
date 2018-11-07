@@ -255,7 +255,7 @@
   <tr>
     <td>artist_id</td>
     <td>string</td> 
-    <td>not null, indexed</td>
+    <td>not null, indexed, foreign key</td>
   </tr>
   <tr>
     <td>created_at</td>
