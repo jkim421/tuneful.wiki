@@ -4,7 +4,7 @@ tunesmith, a clone of BandCamp, is an online music distribution platform where f
 ### 1. Hosting on Heroku
 ### 2. New account creation, login, and guest/demo login
 * Users can create accounts, login, and logout
-* Users can use a demo login go access the site
+* Users can use a demo login go access the site as either fan or artist
 * Users can't use certain features without logging in (following artists, creating artist page, uploading/downloading music)
 ### 3. Artist pages
 * Artist profile with profile picture, bio, links to social media, follow button, and albums links
