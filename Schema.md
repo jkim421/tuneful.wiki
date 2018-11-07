@@ -41,7 +41,7 @@
 | `id`            | integer   | not null, primary key     |
 | `artist_id`     | integer   | not null, indexed, foreign key |
 | `name`          | string    | not null, indexed         |
-| `genre`         | string    | not null                  |
+| `genres`        | array    | not null                  |
 | `release_date`  | string    | not null                  |
 | `description`   | string    | not null                  |
 | `cover_url`     | string    | not null                  |
