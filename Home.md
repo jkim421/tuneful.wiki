@@ -1,0 +1,1 @@
+Full stack project to-be: tunesmith, an online digital marketplace for independent music.
