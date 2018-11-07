@@ -64,7 +64,7 @@
   <tr>
     <td>name</td>
     <td>string</td> 
-    <td>not null</td>
+    <td>not null, indexed</td>
   </tr>
   <tr>
     <td>bio</td>
@@ -108,7 +108,7 @@
   <tr>
     <td>artist_id</td>
     <td>integer</td> 
-    <td>not null, foreign key</td>
+    <td>not null, indexed, foreign key</td>
   </tr>
   <tr>
     <td>name</td>
@@ -152,12 +152,12 @@
   <tr>
     <td>artist_id</td>
     <td>integer</td> 
-    <td>not null, foreign key</td>
+    <td>not null, indexed, foreign key</td>
   </tr>
   <tr>
     <td>name</td>
     <td>string</td> 
-    <td>not null</td>
+    <td>not null, indexed</td>
   </tr>
   <tr>
     <td>release_date</td>
