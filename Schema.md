@@ -59,7 +59,7 @@
   <tr>
     <td>user_id</td>
     <td>integer</td> 
-    <td>foreign_key</td>
+    <td>not null, foreign_key</td>
   </tr>
   <tr>
     <td>name</td>
