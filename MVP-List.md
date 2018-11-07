@@ -15,7 +15,7 @@ tunesmith, a clone of BandCamp, is an online music distribution platform where f
 * Displays song length and shows remaining time
 ### 5. Search
 * Users can search for artists or albums with search bar
-* Users can use filters on home page to sort by genre and release date
+* Users can use filters on home page to sort albums by genre and release date
 ### 6. Upload/download songs
 * Artists can upload albums and songs to their page for streaming and download
 * Users can download songs if made available for download
