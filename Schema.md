@@ -1,7 +1,6 @@
 # Database Schema
 
 ## `users`
-|     :---:       |    :--:   |   :---:                   |
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
 | id              | integer   | not null, primary key     |
@@ -13,7 +12,6 @@
 | updated_at      | datetime  | not null, indexed, unique |
 
 ## `artists`
-|     :---:       |    :--:   |   :---:                   |
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
 | id              | integer   | not null, primary key     |
@@ -26,7 +24,6 @@
 | updated_at      | datetime  | not null                  |
 
 ## `songs`
-|     :---:       |    :--:   |   :---:                   |
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
 | id              | integer   | not null, primary key     |
@@ -39,7 +36,6 @@
 | updated_at      | datetime  | not null                  |
 
 ## `albums`
-|     :---:       |    :--:   |   :---:                   |
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
 | id              | integer   | not null, primary key     |
@@ -53,7 +49,6 @@
 | updated_at      | datetime  | not null                  |
 
 ## `user_comments`
-|     :---:       |    :--:   |   :---:                   |
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
 | id              | integer   | not null, primary key     |
@@ -64,7 +59,6 @@
 | updated_at      | datetime  | not null                  |
 
 ## `user_follows`
-|     :---:       |    :--:   |   :---:                   |
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
 | id              | integer   | not null, primary key     |
