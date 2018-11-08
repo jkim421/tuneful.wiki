@@ -30,9 +30,11 @@
 | `name`          | string    | not null, indexed         |
 | `artist_id`     | integer   | not null, indexed, foreign key |
 | `album_id`      | integer   | not null, foreign key     |
+| `track_number`  | integer   | not null                  |
 | `stream_url`    | string    | not null                  |
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
+* index on `[:album_id, track_number], unique: true`
 
 ## `albums`
 | column name     | data type | details                   |
