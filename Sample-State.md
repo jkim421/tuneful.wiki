@@ -8,7 +8,8 @@
         name: "The Bleating Edge",
         bio: "Hailing from the frothy northern coast of Scotland, The Bleating Edge delivers a synth-based softcore post-punk acoustic apocalypse.",
         location: "Scotland",
-        picture_url: "assets/the_bleating_edge.png"
+        picture_url: "assets/the_bleating_edge.png",
+        album_ids: [26, 27, 35]
       }
     },
     albums: {
@@ -19,7 +20,8 @@
         release_date: "April 10, 2018",
         description: "A new sound inspired by a dream about Stonehenge",
         cover_url: "assets/haggard_days.png",
-        downloadable: true
+        downloadable: true,
+        song_ids: [78, 79, 80, 81]
       },
       27: {
         id: 27,
@@ -61,13 +63,23 @@
       }
     },
     users: {
+      1: {
+        id: 1,
+        username: "jkim21",
+        followed_artist_ids: [2, 17, 23],
+        downloaded_album_ids: [4, 21, 19]
+      },
       7: {
         id: 7,
-        username: "tbd1991"
+        username: "tbd1991",
+        followed_artist_ids: [13, 8, 26, 17],
+        downloaded_album_ids: [26, 35, 15]
       },
       13: {
         id: 13,
-        username: "ricksteves"
+        username: "ricksteves",
+        followed_artist_ids: [13, 21, 2, 30],
+        downloaded_album_ids: [26, 18, 15]
       }
     },
     album_comments: {
@@ -90,6 +102,6 @@
     login: ["Incorrect login credentials"],
     album_comment: ["Body can't be empty"]
   },
-  session: { currentUserId: 40 }
+  session: { currentUserId: 1 }
 }
 ```
