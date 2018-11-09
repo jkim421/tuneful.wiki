@@ -42,11 +42,11 @@
 | `id`            | integer   | not null, primary key     |
 | `artist_id`     | integer   | not null, indexed, foreign key |
 | `name`          | string    | not null, indexed         |
-| `genres`        | array    | not null                  |
+| `genres`        | array     | not null                  |
 | `release_date`  | datetime  | not null                  |
 | `description`   | string    | not null                  |
 | `cover_url`     | string    | not null                  |
-| `downloadable?` | string    | not null                  |
+| `downloadable?` | string    | default: true             |
 | `created_at`    | datetime  | not null                  |
 | `updated_at`    | datetime  | not null                  |
 * index on `artist_id`
