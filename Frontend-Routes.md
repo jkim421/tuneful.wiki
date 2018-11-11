@@ -1,15 +1,18 @@
 # Frontend Routes
 
 Root Components:
-* Root
-  * App
-    * NavBar
-    * Body
-    * Footer
+* `Root`
+  * `App`
+    * `NavBar`
+    * `Body`
+    * `Footer`
 
-Body Routes:
+Routes:
 * `/`
-  * `Home`
+  * `Landing`
+    * `Features`
+    * `NewNotable`
+    * `Discover`
 * `/login`
   * `SessionForm`
 * `/signup`
@@ -17,8 +20,8 @@ Body Routes:
 * `/users/:user_id`
   * `ProfileSidebar`
   * `AlbumIndex`
-* `/users/:user_id/follows`
-  * `FollowIndex`
+* `/users/:user_id/collection`
+  * `CollectionIndex`
 * `/albums/:album_id`
   * `ProfileSidebar`
   * `AlbumDetail`
