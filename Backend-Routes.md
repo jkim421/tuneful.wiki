@@ -16,9 +16,6 @@
 * `albums`
   * `GET api/albums` - returns limited album info for search bar
   * `POST API/albums` - creates album
-* `artists/albums`
-  * `POST /api/artists/albums` - creates album
-  * `GET /api/artists/albums` - returns albums by given artist
 * `songs`
   * `GET /api/songs/:album_id` - returns songs for given album
   * `POST /api/songs` - creates song
