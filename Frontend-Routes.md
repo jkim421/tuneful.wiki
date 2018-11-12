@@ -3,14 +3,14 @@
 Root Components:
 * `Root`
   * `App`
-    * `NavBar`
-    * `Body`
-    * `Footer`
+    * `Header` - home or narrow
+    * `Content`
+    * `Footer` - home or narrow
 
-Routes:
+Routes and Components for `Content`:
 * `/`
   * `Landing`
-    * `Features`
+    * `Featured`
     * `NewNotable`
     * `Discover`
 * `/login`
