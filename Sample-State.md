@@ -5,6 +5,7 @@
     artists: {
       13: {
         id: 13,
+        user_id: 1,
         name: "The Bleating Edge",
         bio: "Hailing from the frothy northern coast of Scotland, The Bleating Edge delivers a synth-based softcore post-punk acoustic apocalypse.",
         location: "Scotland",
