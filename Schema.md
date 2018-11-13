@@ -72,7 +72,7 @@
 * index on `user_id`
 * index on `album_id`
 
-## `user_follows`
+## `followed_artists`
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
 | `id`            | integer   | not null, primary key     |
@@ -82,7 +82,7 @@
 | `updated_at`    | datetime  |                           |
 * index on `[:user_id, artist_id], unique: true`
 
-## `user_downloads`
+## `collection_albums`
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
 | `id`            | integer   | not null, primary key     |
