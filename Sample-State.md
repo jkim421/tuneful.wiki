@@ -67,19 +67,19 @@
         id: 1,
         username: "jkim21",
         followed_artist_ids: [2, 17, 23],
-        downloaded_album_ids: [4, 21, 19]
+        collection_album_ids: [4, 21, 19]
       },
       7: {
         id: 7,
         username: "tbd1991",
         followed_artist_ids: [13, 8, 26, 17],
-        downloaded_album_ids: [26, 35, 15]
+        collection_album_ids: [26, 35, 15]
       },
       13: {
         id: 13,
         username: "ricksteves",
         followed_artist_ids: [13, 21, 2, 30],
-        downloaded_album_ids: [26, 18, 15]
+        collection_album_ids: [26, 18, 15]
       }
     },
     album_comments: {
