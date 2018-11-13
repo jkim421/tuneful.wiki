@@ -14,14 +14,14 @@
 ## `artists`
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
-| `id`            | integer   | not null, primary key     |
+| `id`            | integer   |           primary key     |
 | `user_id`       | integer   | not null, foreign key     |
 | `name`          | string    | not null, indexed         |
-| `bio`           | string    | not null                  |
+| `bio`           | string    |                           |
 | `location`      | string    | not null                  |
-| `picture_url`   | string    | not null                  |
-| `created_at`    | datetime  | not null                  |
-| `updated_at`    | datetime  | not null                  |
+| `picture_url`   | string    |                           |
+| `created_at`    | datetime  |                           |
+| `updated_at`    | datetime  |                           |
 
 ## `songs`
 | column name     | data type | details                   |
@@ -32,8 +32,8 @@
 | `album_id`      | integer   | not null, foreign key     |
 | `track_number`  | integer   | not null                  |
 | `stream_url`    | string    | not null                  |
-| `created_at`    | datetime  | not null                  |
-| `updated_at`    | datetime  | not null                  |
+| `created_at`    | datetime  |                           |
+| `updated_at`    | datetime  |                           |
 * index on `[:album_id, track_number], unique: true`
 
 ## `albums`
@@ -44,11 +44,11 @@
 | `name`          | string    | not null, indexed         |
 | `genres`        | array     | not null                  |
 | `release_date`  | datetime  | not null                  |
-| `description`   | string    | not null                  |
+| `description`   | string    |                           |
 | `cover_url`     | string    | not null                  |
 | `downloadable?` | string    | default: true             |
-| `created_at`    | datetime  | not null                  |
-| `updated_at`    | datetime  | not null                  |
+| `created_at`    | datetime  |                           |
+| `updated_at`    | datetime  |                           |
 * index on `artist_id`
 
 ## `genres`
@@ -56,8 +56,8 @@
 |     :---        |    :--    |   :---                    |
 | `id`            | integer   | not null, primary key     |
 | `name`          | string    | not null, indexed         |
-| `created_at`    | datetime  | not null                  |
-| `updated_at`    | datetime  | not null                  |
+| `created_at`    | datetime  |                           |
+| `updated_at`    | datetime  |                           |
 * index on `name`
 
 ## `album_comments`
@@ -67,8 +67,8 @@
 | `user_id`       | integer   | not null, indexed, foreign key |
 | `album_id`      | integer   | not null, indexed, foreign key |
 | `body`          | string    | not null, indexed         |
-| `created_at`    | datetime  | not null                  |
-| `updated_at`    | datetime  | not null                  |
+| `created_at`    | datetime  |                           |
+| `updated_at`    | datetime  |                           |
 * index on `user_id`
 * index on `album_id`
 
@@ -78,8 +78,8 @@
 | `id`            | integer   | not null, primary key     |
 | `user_id`       | integer   | not null, indexed, foreign key |
 | `artist_id`     | integer   | not null, indexed, foreign key |
-| `created_at`    | datetime  | not null                  |
-| `updated_at`    | datetime  | not null                  |
+| `created_at`    | datetime  |                           |
+| `updated_at`    | datetime  |                           |
 * index on `[:user_id, artist_id], unique: true`
 
 ## `user_downloads`
@@ -88,6 +88,6 @@
 | `id`            | integer   | not null, primary key     |
 | `user_id`       | integer   | not null, indexed, foreign key |
 | `album_id`      | integer   | not null, indexed, foreign key |
-| `created_at`    | datetime  | not null                  |
-| `updated_at`    | datetime  | not null                  |
+| `created_at`    | datetime  |                           |
+| `updated_at`    | datetime  |                           |
 * index on `[:user_id, album_id], unique: true`
