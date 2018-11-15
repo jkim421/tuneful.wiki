@@ -45,10 +45,12 @@
 | `release_date`  | datetime  | not null                  |
 | `description`   | string    |                           |
 | `cover_url`     | string    | not null                  |
-| `downloadable?` | string    | default: true             |
+| `downloadable`  | boolean   | default: true             |
+| `featured`      | boolean   | default: false            |
 | `created_at`    | datetime  |                           |
 | `updated_at`    | datetime  |                           |
 * index on `artist_id`
+* index on `featured`
 
 ## `genres`
 | column name     | data type | details                   |
