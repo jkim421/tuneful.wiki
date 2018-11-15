@@ -18,7 +18,7 @@
 | `user_id`       | integer   | not null, foreign key     |
 | `name`          | string    | not null, indexed         |
 | `bio`           | string    |                           |
-| `location`      | string    | not null                  |
+| `location`      | string    |                           |
 | `picture_url`   | string    |                           |
 | `created_at`    | datetime  |                           |
 | `updated_at`    | datetime  |                           |
@@ -29,8 +29,8 @@
 | `id`            | integer   | not null, primary key     |
 | `title`         | string    | not null, indexed         |
 | `album_id`      | integer   | not null, foreign key     |
-| `track_num`  | integer   | not null                  |
-| `stream_url`    | string    | not null                  |
+| `track_num`     | integer   | not null                  |
+| `stream_url`    | string    |                           |
 | `created_at`    | datetime  |                           |
 | `updated_at`    | datetime  |                           |
 * index on `[:album_id, track_number], unique: true`
@@ -42,9 +42,9 @@
 | `artist_id`     | integer   | not null, indexed, foreign key |
 | `title`         | string    | not null, indexed         |
 | `genre_id`      | integer   | not null, foreign key     |
-| `release_date`  | datetime  | not null                  |
+| `release_date`  | datetime  |                           |
 | `description`   | string    |                           |
-| `cover_url`     | string    | not null                  |
+| `cover_url`     | string    |                           |
 | `downloadable`  | boolean   | default: true             |
 | `featured`      | boolean   | default: false            |
 | `created_at`    | datetime  |                           |
