@@ -30,7 +30,7 @@
 | `title`         | string    | not null, indexed         |
 | `artist_id`     | integer   | not null, indexed, foreign key |
 | `album_id`      | integer   | not null, foreign key     |
-| `track_number`  | integer   | not null                  |
+| `track_num`  | integer   | not null                  |
 | `stream_url`    | string    | not null                  |
 | `created_at`    | datetime  |                           |
 | `updated_at`    | datetime  |                           |
