@@ -27,7 +27,7 @@
 | column name     | data type | details                   |
 |     :---        |    :--    |   :---                    |
 | `id`            | integer   | not null, primary key     |
-| `name`          | string    | not null, indexed         |
+| `title`         | string    | not null, indexed         |
 | `artist_id`     | integer   | not null, indexed, foreign key |
 | `album_id`      | integer   | not null, foreign key     |
 | `track_number`  | integer   | not null                  |
@@ -41,7 +41,7 @@
 |     :---        |    :--    |   :---                    |
 | `id`            | integer   | not null, primary key     |
 | `artist_id`     | integer   | not null, indexed, foreign key |
-| `name`          | string    | not null, indexed         |
+| `title`         | string    | not null, indexed         |
 | `genres`        | array     | not null                  |
 | `release_date`  | datetime  | not null                  |
 | `description`   | string    |                           |
